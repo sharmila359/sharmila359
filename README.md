@@ -64,6 +64,6 @@
 
 ###
 
-<h3 align="left">🔥   My Stats :</h3>
+<h3 align="left">🔥   Key Skill : AI & Data Engineering<br><br>Prompt Engineering, Context Engineering, <br>RAG (Retrieval-Augmented Generation), Embeddings & Semantic Search, <br>MCP (Model Context Protocol), <br>Multi-Agent AI Development (Langraph)</h3>
 
 ###
